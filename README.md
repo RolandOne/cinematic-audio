@@ -2,11 +2,39 @@
 
 Create three original takes against a short video, compare them at the same playhead and export the chosen mix as a WAV, MP3 and aligned FLAC stems. Python, NumPy, SciPy and FFmpeg handle rendering locally. No API keys or model downloads are required.
 
+## Listen to Resonance
+
+**[▶ Play the V2 sampler](https://rolandone.github.io/cinematic-audio/sampler.mp3)** · **[▶ Play the original sampler](https://rolandone.github.io/cinematic-audio/original/sampler.mp3)**
+
+Each sampler runs for 30 seconds. The MP3 links open in your browser. No installation or sign-in required.
+
+[![Open Resonance V2 to compare three takes of Aphelion](docs/resonance.png)](https://rolandone.github.io/cinematic-audio/)
+
+**[Open the V2 listening room](https://rolandone.github.io/cinematic-audio/)** to compare 15 takes across five scenes. Press **B** during playback to switch takes at the same moment. Solo a stem, drag its waveform or export a revision note. Use **Download selected score** to get the matching JSON.
+
+**[Open the original listening room](https://rolandone.github.io/cinematic-audio/original/)** to compare the Previous and Cinema arrangements of all eight cues. The original *Dead Air* has a sudden loud hit at 23.5 seconds.
+
+| Cue | V2 take 1 | Original Cinema mix |
+| --- | --- | --- |
+| Aphelion | [▶ Sci-fi](https://rolandone.github.io/cinematic-audio/aphelion.mp3) · [Compare](https://rolandone.github.io/cinematic-audio/#aphelion) | [▶ Play](https://rolandone.github.io/cinematic-audio/original/aphelion.mp3) · [Compare](https://rolandone.github.io/cinematic-audio/original/#aphelion) |
+| Redline | [▶ Action](https://rolandone.github.io/cinematic-audio/redline.mp3) · [Compare](https://rolandone.github.io/cinematic-audio/#redline) | [▶ Play](https://rolandone.github.io/cinematic-audio/original/redline.mp3) · [Compare](https://rolandone.github.io/cinematic-audio/original/#redline) |
+| Sun Eater | [▶ Documentary](https://rolandone.github.io/cinematic-audio/sun-eater.mp3) · [Compare](https://rolandone.github.io/cinematic-audio/#sun-eater) | [▶ Play](https://rolandone.github.io/cinematic-audio/original/sun-eater.mp3) · [Compare](https://rolandone.github.io/cinematic-audio/original/#sun-eater) |
+| Letters Home | [▶ Emotional](https://rolandone.github.io/cinematic-audio/letters-home.mp3) · [Compare](https://rolandone.github.io/cinematic-audio/#letters-home) | [▶ Play](https://rolandone.github.io/cinematic-audio/original/letters-home.mp3) · [Compare](https://rolandone.github.io/cinematic-audio/original/#letters-home) |
+| Dead Air | [▶ Horror](https://rolandone.github.io/cinematic-audio/dead-air.mp3) · [Compare](https://rolandone.github.io/cinematic-audio/#dead-air) | [▶ Play](https://rolandone.github.io/cinematic-audio/original/dead-air.mp3) · [Compare](https://rolandone.github.io/cinematic-audio/original/#dead-air) |
+| Skyguard | — | [▶ Play](https://rolandone.github.io/cinematic-audio/original/skyguard.mp3) · [Compare](https://rolandone.github.io/cinematic-audio/original/#skyguard) |
+| Glass Orchard | — | [▶ Play](https://rolandone.github.io/cinematic-audio/original/glass-orchard.mp3) · [Compare](https://rolandone.github.io/cinematic-audio/original/#glass-orchard) |
+| Last Train | — | [▶ Play](https://rolandone.github.io/cinematic-audio/original/last-train.mp3) · [Compare](https://rolandone.github.io/cinematic-audio/original/#last-train) |
+
+
+[Recording credits](https://rolandone.github.io/cinematic-audio/Credits.txt) · [V2 video preview](https://rolandone.github.io/cinematic-audio/Resonance-V2.mp4) · [Original video preview](https://rolandone.github.io/cinematic-audio/Resonance-Original.mp4)
+
 ## Install
 
-On macOS or Linux, install Python 3.10+ with venv, FFmpeg and FFprobe. From this checkout run
+On macOS or Linux, install Python 3.10+ with venv, FFmpeg and FFprobe. For a new installation run
 
 ```sh
+git clone --single-branch https://github.com/RolandOne/cinematic-audio.git
+cd cinematic-audio
 sh install.sh
 ```
 
@@ -27,7 +55,7 @@ To build the larger listening room from scratch, run
 python scripts/showcase.py local/showcase
 ```
 
-Open `local/showcase/Listen.html`. The five Resonance timelines yield 15 new 30-second scores. These examples use synthesis and selected timing markers only. The original recordings, artwork and archive are separate.
+Open `local/showcase/Listen.html`. The five Resonance timelines yield 15 new 30-second scores. These examples use synthesis and selected timing markers only. The original recordings and artwork live separately on the demo branch.
 
 ## Score a video
 
