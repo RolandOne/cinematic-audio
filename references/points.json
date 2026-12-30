@@ -1,0 +1,5 @@
+{"seconds": 8, "points": [
+  {"at": 1.25, "kind": "cut", "label": "Approach"},
+  {"at": 3.5, "kind": "reveal", "label": "First light"},
+  {"at": 5.75, "kind": "impact", "label": "Touchdown"}
+]}

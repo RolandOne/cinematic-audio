@@ -1,0 +1,35 @@
+{
+  "seconds": 30,
+  "points": [
+    {
+      "at": 0,
+      "label": "Ignition",
+      "kind": "cut"
+    },
+    {
+      "at": 3.75,
+      "label": "Launch",
+      "kind": "impact"
+    },
+    {
+      "at": 11.25,
+      "label": "Overtake",
+      "kind": "reveal"
+    },
+    {
+      "at": 15,
+      "label": "Slow motion",
+      "kind": "cut"
+    },
+    {
+      "at": 18.75,
+      "label": "Full speed",
+      "kind": "impact"
+    },
+    {
+      "at": 26.25,
+      "label": "Cut to black",
+      "kind": "cut"
+    }
+  ]
+}

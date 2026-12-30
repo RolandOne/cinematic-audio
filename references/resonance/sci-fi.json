@@ -1,0 +1,30 @@
+{
+  "seconds": 30,
+  "points": [
+    {
+      "at": 0,
+      "label": "Drift",
+      "kind": "cut"
+    },
+    {
+      "at": 6,
+      "label": "First light",
+      "kind": "reveal"
+    },
+    {
+      "at": 12,
+      "label": "Orbit",
+      "kind": "impact"
+    },
+    {
+      "at": 18,
+      "label": "Eclipse",
+      "kind": "cut"
+    },
+    {
+      "at": 24,
+      "label": "Earthrise",
+      "kind": "reveal"
+    }
+  ]
+}

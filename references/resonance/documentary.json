@@ -1,0 +1,30 @@
+{
+  "seconds": 30,
+  "points": [
+    {
+      "at": 0,
+      "label": "Wide shot",
+      "kind": "cut"
+    },
+    {
+      "at": 5,
+      "label": "First steps",
+      "kind": "cut"
+    },
+    {
+      "at": 12.5,
+      "label": "Dust wall",
+      "kind": "reveal"
+    },
+    {
+      "at": 20,
+      "label": "Charge",
+      "kind": "impact"
+    },
+    {
+      "at": 26.25,
+      "label": "Title",
+      "kind": "reveal"
+    }
+  ]
+}

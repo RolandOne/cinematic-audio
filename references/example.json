@@ -1,0 +1,17 @@
+{
+  "seconds": 5, "seed": 273, "room": 2.7, "marks": [[0, "Approach"], [2, "Reveal"]],
+  "tracks": [
+    {"name":"Orbit","send":0.33,"duck":["Landing",2.5],"hp":65},
+    {"name":"Landing","send":0.22,"drive":0.7},
+    {"name":"Dust","hp":280,"send":0.4,"delay":[217,0.17]}
+  ],
+  "events": [
+    {"track":"Orbit","kind":"pad","at":0,"duration":4.5,"note":50,"db":-12},
+    {"track":"Orbit","kind":"felt","at":0.13,"duration":2.8,"note":69,"db":-9},
+    {"track":"Dust","kind":"grains","at":0.4,"duration":1.6,"note":91,"db":-12,"pan":-0.7,"end_pan":0.7},
+    {"track":"Dust","kind":"swell","at":1,"duration":1,"db":-10},
+    {"track":"Landing","kind":"skin","at":2,"duration":2.5,"note":33,"db":-1},
+    {"track":"Dust","kind":"metal","at":2.04,"duration":2.8,"note":81,"db":-15},
+    {"track":"Orbit","kind":"pad","at":2,"duration":2.62,"note":57,"db":-10}
+  ]
+}

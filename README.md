@@ -1,0 +1,59 @@
+# Cinematic Audio v2
+
+Create three original takes against a short video, compare them at the same playhead and export the chosen mix as a WAV, MP3 and aligned FLAC stems. Python, NumPy, SciPy and FFmpeg handle rendering locally. No API keys or model downloads are required.
+
+## Install
+
+On macOS or Linux, install Python 3.10+ with venv, FFmpeg and FFprobe. From this checkout run
+
+```sh
+sh install.sh
+```
+
+The installer creates a local virtual environment, installs the Python dependencies and links this checkout into both Codex and Claude Code skills folders. Use `sh install.sh codex` or `sh install.sh claude` for one client. Existing unrelated installations are preserved. Keep the checkout in place. Open a fresh agent session and request `$cinematic-audio`.
+
+## First listen
+
+```sh
+source .venv/bin/activate
+python scripts/studio.py score references/points.json local/first --style sci-fi
+```
+
+Open `local/first/Listen.html` in Chrome. Play and press **B** to cycle through synchronized takes. Click a marker to replay a transition. Solo **Body** to isolate impacts or mute **Atmosphere** to judge the attack. Drag a waveform horizontally to preview a stem shift. Add a note at the current playhead and export the session before closing.
+
+To build the larger listening room from scratch, run
+
+```sh
+python scripts/showcase.py local/showcase
+```
+
+Open `local/showcase/Listen.html`. The five Resonance timelines yield 15 new 30-second scores. These examples use synthesis and selected timing markers only. The original recordings, artwork and archive are separate.
+
+## Score a video
+
+```sh
+python scripts/studio.py analyze scene.mp4 points.json
+python scripts/studio.py score points.json local/scene --style action
+```
+
+For a first pass, pass the video directly in place of points.json. Pick `sci-fi`, `horror`, `action`, `documentary` or `emotional`. Use a fresh output directory for each render. The analyzer detects frame changes, motion spikes and brightness rises. Review its guesses in context. A flash can resemble a cut and a quiet reveal may escape detection. The time origin is the first displayed frame. The input soundtrack is excluded.
+
+Edit the [timing sheet](references/points.json) before rendering. Set `at` in seconds, `kind` to cut, reveal or impact and optionally `label` and `recipe`. Keep times increasing and unique. The [library](references/library.json) contains 60 layered recipes and the five style profiles. A negative layer offset starts before its marker. Edit the expanded [score](references/score.md) to customize pitches, envelopes, spatial motion and processing.
+
+## Revise a take
+
+Use **Edit individual events** to adjust the selected take's event times. Waveform shifts apply to all takes. Event-level edits are audible after rendering. Export the session, then use the matching score file.
+
+```sh
+python scripts/studio.py revise local/scene/take-2/score.json ~/Downloads/session.json local/revision
+```
+
+The revision adds stem offsets to event times and retains notes. Keep event starts inside the cue. Solo and mute are listening controls. A score fingerprint prevents applying edits to a different arrangement. For a hand-edited score use `python scripts/cinema.py references/example.json local/single`.
+
+## Check the result
+
+Each take includes a 48 kHz 24-bit WAV with markers, a 320 kbps MP3, numbered lossless stems, score and measurements. Duration, loudness, decoded true peak and stem reconstruction are checked during export. The default gates are −14 LUFS ±0.55, at most −1.5 dBTP and stem sum error at most 0.000002.
+
+Review stereo correlation, mono loss, energy below 160 Hz, from 160 Hz to 4 kHz and above 4 kHz, quiet spans and the 5th to 95th percentile spread of active 50 ms RMS levels. The spread is a diagnostic, distinct from EBU LRA. Quiet spans at or below −60 dBFS for at least 250 ms can be intentional. Listen in context before delivery. The browser plays compressed stems. Use the WAV for editing.
+
+Run `python -m unittest discover -s tests -v` to exercise signal checks, recipes, variations, video timing and session revisions. Rendering holds stems in memory. Work scene by scene on longer projects.
