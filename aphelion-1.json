@@ -1,0 +1,350 @@
+{
+  "seconds": 30,
+  "seed": 321,
+  "room": 2.5,
+  "fade": 0.3,
+  "tracks": [
+    {
+      "name": "Atmosphere",
+      "send": 0.3,
+      "duck": [
+        "Body",
+        3
+      ]
+    },
+    {
+      "name": "Body",
+      "send": 0.14,
+      "drive": 0.55
+    },
+    {
+      "name": "Detail",
+      "hp": 180,
+      "send": 0.25
+    },
+    {
+      "name": "Motion",
+      "send": 0.2
+    }
+  ],
+  "events": [
+    {
+      "track": "Atmosphere",
+      "at": 0,
+      "kind": "pad",
+      "duration": 7,
+      "db": -15,
+      "note": 38
+    },
+    {
+      "track": "Detail",
+      "kind": "felt",
+      "at": 0.32,
+      "duration": 1.0935000000000001,
+      "db": -17,
+      "note": 50,
+      "pan": 0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "felt",
+      "at": 1.13,
+      "duration": 1.0935000000000001,
+      "db": -20,
+      "note": 57,
+      "pan": -0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "felt",
+      "at": 1.94,
+      "duration": 1.62,
+      "db": -17,
+      "note": 64,
+      "pan": 0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "felt",
+      "at": 2.75,
+      "duration": 1.0935000000000001,
+      "db": -20,
+      "note": 60,
+      "pan": -0.24
+    },
+    {
+      "track": "Atmosphere",
+      "at": 6,
+      "kind": "pad",
+      "duration": 7,
+      "db": -15,
+      "note": 45
+    },
+    {
+      "track": "Detail",
+      "kind": "felt",
+      "at": 6.32,
+      "duration": 1.0935000000000001,
+      "db": -17,
+      "note": 57,
+      "pan": 0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "felt",
+      "at": 7.13,
+      "duration": 1.0935000000000001,
+      "db": -20,
+      "note": 64,
+      "pan": -0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "felt",
+      "at": 7.94,
+      "duration": 1.62,
+      "db": -17,
+      "note": 71,
+      "pan": 0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "felt",
+      "at": 8.75,
+      "duration": 1.0935000000000001,
+      "db": -20,
+      "note": 67,
+      "pan": -0.24
+    },
+    {
+      "track": "Atmosphere",
+      "at": 12,
+      "kind": "pad",
+      "duration": 7,
+      "db": -15,
+      "note": 41
+    },
+    {
+      "track": "Detail",
+      "kind": "felt",
+      "at": 12.32,
+      "duration": 1.0935000000000001,
+      "db": -17,
+      "note": 53,
+      "pan": 0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "felt",
+      "at": 13.13,
+      "duration": 1.0935000000000001,
+      "db": -20,
+      "note": 60,
+      "pan": -0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "felt",
+      "at": 13.94,
+      "duration": 1.62,
+      "db": -17,
+      "note": 67,
+      "pan": 0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "felt",
+      "at": 14.75,
+      "duration": 1.0935000000000001,
+      "db": -20,
+      "note": 63,
+      "pan": -0.24
+    },
+    {
+      "track": "Atmosphere",
+      "at": 18,
+      "kind": "pad",
+      "duration": 7,
+      "db": -15,
+      "note": 48
+    },
+    {
+      "track": "Detail",
+      "kind": "felt",
+      "at": 18.32,
+      "duration": 1.0935000000000001,
+      "db": -17,
+      "note": 60,
+      "pan": 0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "felt",
+      "at": 19.13,
+      "duration": 1.0935000000000001,
+      "db": -20,
+      "note": 67,
+      "pan": -0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "felt",
+      "at": 19.94,
+      "duration": 1.62,
+      "db": -17,
+      "note": 74,
+      "pan": 0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "felt",
+      "at": 20.75,
+      "duration": 1.0935000000000001,
+      "db": -20,
+      "note": 70,
+      "pan": -0.24
+    },
+    {
+      "track": "Atmosphere",
+      "at": 24,
+      "kind": "pad",
+      "duration": 6,
+      "db": -15,
+      "note": 38
+    },
+    {
+      "track": "Detail",
+      "kind": "felt",
+      "at": 24.32,
+      "duration": 1.0935000000000001,
+      "db": -17,
+      "note": 50,
+      "pan": 0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "felt",
+      "at": 25.13,
+      "duration": 1.0935000000000001,
+      "db": -20,
+      "note": 57,
+      "pan": -0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "felt",
+      "at": 25.94,
+      "duration": 1.62,
+      "db": -17,
+      "note": 64,
+      "pan": 0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "felt",
+      "at": 26.75,
+      "duration": 1.0935000000000001,
+      "db": -20,
+      "note": 60,
+      "pan": -0.24
+    },
+    {
+      "kind": "skin",
+      "track": "Body",
+      "note": 51,
+      "db": -14,
+      "duration": 0.791,
+      "at": 0
+    },
+    {
+      "kind": "pad",
+      "track": "Body",
+      "note": 52,
+      "db": -5,
+      "duration": 4.3,
+      "at": 6
+    },
+    {
+      "kind": "metal",
+      "track": "Detail",
+      "note": 64,
+      "db": -13,
+      "duration": 2.881,
+      "at": 6.072
+    },
+    {
+      "kind": "metal",
+      "track": "Body",
+      "note": 73,
+      "db": -5,
+      "duration": 1.48,
+      "at": 12
+    },
+    {
+      "kind": "grains",
+      "track": "Detail",
+      "note": 85,
+      "db": -13,
+      "duration": 0.992,
+      "density": 154,
+      "ring": 0.32,
+      "at": 12.072
+    },
+    {
+      "kind": "swell",
+      "track": "Motion",
+      "note": 58,
+      "db": -5,
+      "duration": 1.18,
+      "pan": -0.8,
+      "end_pan": 0.8,
+      "at": 16.82
+    },
+    {
+      "kind": "skin",
+      "track": "Body",
+      "note": 51,
+      "db": -14,
+      "duration": 0.791,
+      "at": 18
+    },
+    {
+      "kind": "pad",
+      "track": "Body",
+      "note": 52,
+      "db": -5,
+      "duration": 4.3,
+      "at": 24
+    },
+    {
+      "kind": "metal",
+      "track": "Detail",
+      "note": 64,
+      "db": -13,
+      "duration": 2.881,
+      "at": 24.072
+    }
+  ],
+  "marks": [
+    [
+      0,
+      "Drift"
+    ],
+    [
+      6,
+      "First light"
+    ],
+    [
+      12,
+      "Orbit"
+    ],
+    [
+      18,
+      "Eclipse"
+    ],
+    [
+      24,
+      "Earthrise"
+    ]
+  ]
+}

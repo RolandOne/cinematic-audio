@@ -1,0 +1,444 @@
+{
+  "seconds": 30,
+  "seed": 322,
+  "room": 1.4,
+  "fade": 0.3,
+  "tracks": [
+    {
+      "name": "Atmosphere",
+      "send": 0.3,
+      "duck": [
+        "Body",
+        3
+      ]
+    },
+    {
+      "name": "Body",
+      "send": 0.14,
+      "drive": 0.55
+    },
+    {
+      "name": "Detail",
+      "hp": 180,
+      "send": 0.25
+    },
+    {
+      "name": "Motion",
+      "send": 0.2
+    }
+  ],
+  "events": [
+    {
+      "track": "Atmosphere",
+      "at": 0,
+      "kind": "pad",
+      "duration": 7,
+      "db": -11,
+      "note": 43
+    },
+    {
+      "track": "Detail",
+      "kind": "skin",
+      "at": 0.32,
+      "duration": 0.5670000000000001,
+      "db": -21,
+      "note": 55,
+      "pan": 0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "skin",
+      "at": 0.803,
+      "duration": 0.5670000000000001,
+      "db": -24,
+      "note": 55,
+      "pan": -0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "skin",
+      "at": 1.286,
+      "duration": 0.84,
+      "db": -21,
+      "note": 62,
+      "pan": 0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "skin",
+      "at": 1.769,
+      "duration": 0.5670000000000001,
+      "db": -24,
+      "note": 58,
+      "pan": -0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "skin",
+      "at": 2.252,
+      "duration": 0.5670000000000001,
+      "db": -21,
+      "note": 65,
+      "pan": 0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "skin",
+      "at": 2.735,
+      "duration": 0.5670000000000001,
+      "db": -24,
+      "note": 62,
+      "pan": -0.24
+    },
+    {
+      "track": "Atmosphere",
+      "at": 6,
+      "kind": "pad",
+      "duration": 7,
+      "db": -11,
+      "note": 46
+    },
+    {
+      "track": "Detail",
+      "kind": "skin",
+      "at": 6.32,
+      "duration": 0.5670000000000001,
+      "db": -21,
+      "note": 58,
+      "pan": 0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "skin",
+      "at": 6.803,
+      "duration": 0.5670000000000001,
+      "db": -24,
+      "note": 58,
+      "pan": -0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "skin",
+      "at": 7.286,
+      "duration": 0.84,
+      "db": -21,
+      "note": 65,
+      "pan": 0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "skin",
+      "at": 7.769,
+      "duration": 0.5670000000000001,
+      "db": -24,
+      "note": 61,
+      "pan": -0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "skin",
+      "at": 8.252,
+      "duration": 0.5670000000000001,
+      "db": -21,
+      "note": 68,
+      "pan": 0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "skin",
+      "at": 8.735,
+      "duration": 0.5670000000000001,
+      "db": -24,
+      "note": 65,
+      "pan": -0.24
+    },
+    {
+      "track": "Atmosphere",
+      "at": 12,
+      "kind": "pad",
+      "duration": 7,
+      "db": -11,
+      "note": 50
+    },
+    {
+      "track": "Detail",
+      "kind": "skin",
+      "at": 12.32,
+      "duration": 0.5670000000000001,
+      "db": -21,
+      "note": 62,
+      "pan": 0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "skin",
+      "at": 12.803,
+      "duration": 0.5670000000000001,
+      "db": -24,
+      "note": 62,
+      "pan": -0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "skin",
+      "at": 13.286,
+      "duration": 0.84,
+      "db": -21,
+      "note": 69,
+      "pan": 0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "skin",
+      "at": 13.769,
+      "duration": 0.5670000000000001,
+      "db": -24,
+      "note": 65,
+      "pan": -0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "skin",
+      "at": 14.252,
+      "duration": 0.5670000000000001,
+      "db": -21,
+      "note": 72,
+      "pan": 0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "skin",
+      "at": 14.735,
+      "duration": 0.5670000000000001,
+      "db": -24,
+      "note": 69,
+      "pan": -0.24
+    },
+    {
+      "track": "Atmosphere",
+      "at": 18,
+      "kind": "pad",
+      "duration": 7,
+      "db": -11,
+      "note": 48
+    },
+    {
+      "track": "Detail",
+      "kind": "skin",
+      "at": 18.32,
+      "duration": 0.5670000000000001,
+      "db": -21,
+      "note": 60,
+      "pan": 0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "skin",
+      "at": 19.286,
+      "duration": 0.84,
+      "db": -21,
+      "note": 67,
+      "pan": 0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "skin",
+      "at": 19.769,
+      "duration": 0.5670000000000001,
+      "db": -24,
+      "note": 63,
+      "pan": -0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "skin",
+      "at": 20.252,
+      "duration": 0.5670000000000001,
+      "db": -21,
+      "note": 70,
+      "pan": 0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "skin",
+      "at": 20.735,
+      "duration": 0.5670000000000001,
+      "db": -24,
+      "note": 67,
+      "pan": -0.24
+    },
+    {
+      "track": "Atmosphere",
+      "at": 24,
+      "kind": "pad",
+      "duration": 6,
+      "db": -11,
+      "note": 43
+    },
+    {
+      "track": "Detail",
+      "kind": "skin",
+      "at": 24.32,
+      "duration": 0.5670000000000001,
+      "db": -21,
+      "note": 55,
+      "pan": 0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "skin",
+      "at": 24.803,
+      "duration": 0.5670000000000001,
+      "db": -24,
+      "note": 55,
+      "pan": -0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "skin",
+      "at": 25.286,
+      "duration": 0.84,
+      "db": -21,
+      "note": 62,
+      "pan": 0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "skin",
+      "at": 25.769,
+      "duration": 0.5670000000000001,
+      "db": -24,
+      "note": 58,
+      "pan": -0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "skin",
+      "at": 26.735,
+      "duration": 0.5670000000000001,
+      "db": -24,
+      "note": 62,
+      "pan": -0.24
+    },
+    {
+      "kind": "skin",
+      "track": "Body",
+      "note": 42,
+      "db": -11,
+      "duration": 0.663,
+      "at": 0
+    },
+    {
+      "kind": "skin",
+      "track": "Body",
+      "note": 51,
+      "db": -5,
+      "duration": 2.09,
+      "at": 3.75
+    },
+    {
+      "kind": "metal",
+      "track": "Detail",
+      "note": 63,
+      "db": -13,
+      "duration": 1.4,
+      "at": 3.822
+    },
+    {
+      "kind": "swell",
+      "track": "Motion",
+      "note": 55,
+      "db": -5,
+      "duration": 1.72,
+      "pan": -0.8,
+      "end_pan": 0.8,
+      "at": 9.53
+    },
+    {
+      "kind": "skin",
+      "track": "Body",
+      "note": 48,
+      "db": -13,
+      "duration": 1.152,
+      "at": 11.25
+    },
+    {
+      "kind": "swell",
+      "track": "Motion",
+      "note": 49,
+      "db": -5,
+      "duration": 0.99,
+      "pan": -0.8,
+      "end_pan": 0.8,
+      "at": 14.01
+    },
+    {
+      "kind": "skin",
+      "track": "Body",
+      "note": 42,
+      "db": -11,
+      "duration": 0.663,
+      "at": 15
+    },
+    {
+      "kind": "skin",
+      "track": "Body",
+      "note": 51,
+      "db": -5,
+      "duration": 2.09,
+      "at": 18.75
+    },
+    {
+      "kind": "metal",
+      "track": "Detail",
+      "note": 63,
+      "db": -13,
+      "duration": 1.4,
+      "at": 18.822
+    },
+    {
+      "kind": "swell",
+      "track": "Motion",
+      "note": 40,
+      "db": -5,
+      "duration": 0.81,
+      "pan": -0.8,
+      "end_pan": 0.8,
+      "at": 25.44
+    },
+    {
+      "kind": "skin",
+      "track": "Body",
+      "note": 33,
+      "db": -13,
+      "duration": 0.543,
+      "at": 26.25
+    }
+  ],
+  "marks": [
+    [
+      0,
+      "Ignition"
+    ],
+    [
+      3.75,
+      "Launch"
+    ],
+    [
+      11.25,
+      "Overtake"
+    ],
+    [
+      15,
+      "Slow motion"
+    ],
+    [
+      18.75,
+      "Full speed"
+    ],
+    [
+      26.25,
+      "Cut to black"
+    ]
+  ]
+}

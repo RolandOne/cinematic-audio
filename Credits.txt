@@ -1,0 +1,38 @@
+These are original arrangements made with synthesis and CC0 samples.
+The players and audio files contain no dialogue or score excerpts from
+Dune or Marvel. The wind and thunder are archival Hollywood effects from
+the USC collection. No particular film appearance is assumed.
+
+Recording credits
+
+Versilian Studios, Versilian Community Sample Library
+https://versilian-studios.com/vcsl/
+https://github.com/sgossner/VCSL/tree/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e
+
+VSCO 2 Community Edition, Versilian Studios
+Sam Gossner and Simon Dalzell, sample editing by Elan Hickler
+https://versilian-studios.com/vsco-community/
+
+Craig Smith, USC Cinema sound effects transfers
+https://freesound.org/people/craigsmith/sounds/438861/
+https://freesound.org/people/craigsmith/sounds/675988/
+https://freesound.org/people/craigsmith/sounds/438741/
+
+Small choir recorded by blackbar
+https://freesound.org/people/blackbar/sounds/508717/
+https://freesound.org/people/blackbar/sounds/508719/
+https://freesound.org/people/blackbar/sounds/508722/
+https://freesound.org/people/blackbar/sounds/508723/
+
+Group vocals recorded by Shane Vincent at GameSoundCon 2024
+https://freesound.org/people/ShangusBurger/sounds/763909/
+https://freesound.org/people/ShangusBurger/sounds/764331/
+https://freesound.org/people/ShangusBurger/sounds/764230/
+https://freesound.org/people/ShangusBurger/sounds/763894/
+
+The Freesound inputs use high-quality MP3 previews. The instruments from
+Versilian use their WAV samples. Sources were cut, filtered, pitched,
+layered and mixed in stereo. CC0 applies to the source recordings.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+

@@ -1,0 +1,280 @@
+{
+  "seconds": 30,
+  "seed": 322,
+  "room": 3.8,
+  "fade": 0.3,
+  "tracks": [
+    {
+      "name": "Atmosphere",
+      "send": 0.3,
+      "duck": [
+        "Body",
+        3
+      ]
+    },
+    {
+      "name": "Body",
+      "send": 0.14,
+      "drive": 0.55
+    },
+    {
+      "name": "Detail",
+      "hp": 180,
+      "send": 0.25
+    },
+    {
+      "name": "Motion",
+      "send": 0.2
+    }
+  ],
+  "events": [
+    {
+      "track": "Atmosphere",
+      "at": 0,
+      "kind": "pad",
+      "duration": 7,
+      "db": -11,
+      "note": 38
+    },
+    {
+      "track": "Detail",
+      "kind": "metal",
+      "at": 0.32,
+      "duration": 1.9305,
+      "db": -21,
+      "note": 50,
+      "pan": 0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "metal",
+      "at": 1.9645,
+      "duration": 1.9305,
+      "db": -24,
+      "note": 51,
+      "pan": -0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "metal",
+      "at": 3.609,
+      "duration": 2.86,
+      "db": -21,
+      "note": 63,
+      "pan": 0.24
+    },
+    {
+      "track": "Atmosphere",
+      "at": 6,
+      "kind": "pad",
+      "duration": 7,
+      "db": -11,
+      "note": 39
+    },
+    {
+      "track": "Detail",
+      "kind": "metal",
+      "at": 6.32,
+      "duration": 1.9305,
+      "db": -21,
+      "note": 51,
+      "pan": 0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "metal",
+      "at": 7.9645,
+      "duration": 1.9305,
+      "db": -24,
+      "note": 52,
+      "pan": -0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "metal",
+      "at": 9.609,
+      "duration": 2.86,
+      "db": -21,
+      "note": 64,
+      "pan": 0.24
+    },
+    {
+      "track": "Atmosphere",
+      "at": 12,
+      "kind": "pad",
+      "duration": 7,
+      "db": -11,
+      "note": 33
+    },
+    {
+      "track": "Detail",
+      "kind": "metal",
+      "at": 12.32,
+      "duration": 1.9305,
+      "db": -21,
+      "note": 45,
+      "pan": 0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "metal",
+      "at": 15.609,
+      "duration": 2.86,
+      "db": -21,
+      "note": 58,
+      "pan": 0.24
+    },
+    {
+      "track": "Atmosphere",
+      "at": 18,
+      "kind": "pad",
+      "duration": 7,
+      "db": -11,
+      "note": 39
+    },
+    {
+      "track": "Detail",
+      "kind": "metal",
+      "at": 18.32,
+      "duration": 1.9305,
+      "db": -21,
+      "note": 51,
+      "pan": 0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "metal",
+      "at": 19.9645,
+      "duration": 1.9305,
+      "db": -24,
+      "note": 52,
+      "pan": -0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "metal",
+      "at": 21.609,
+      "duration": 2.86,
+      "db": -21,
+      "note": 64,
+      "pan": 0.24
+    },
+    {
+      "track": "Atmosphere",
+      "at": 24,
+      "kind": "pad",
+      "duration": 6,
+      "db": -11,
+      "note": 38
+    },
+    {
+      "track": "Detail",
+      "kind": "metal",
+      "at": 24.32,
+      "duration": 1.9305,
+      "db": -21,
+      "note": 50,
+      "pan": 0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "metal",
+      "at": 25.9645,
+      "duration": 1.9305,
+      "db": -24,
+      "note": 51,
+      "pan": -0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "metal",
+      "at": 27.609,
+      "duration": 2.3909999999999982,
+      "db": -21,
+      "note": 63,
+      "pan": 0.24
+    },
+    {
+      "kind": "pad",
+      "track": "Body",
+      "note": 34,
+      "db": -5,
+      "duration": 3.4,
+      "at": 0
+    },
+    {
+      "kind": "metal",
+      "track": "Detail",
+      "note": 46,
+      "db": -12,
+      "duration": 2.278,
+      "at": 0.018
+    },
+    {
+      "kind": "pad",
+      "track": "Body",
+      "note": 31,
+      "db": -5,
+      "duration": 4.76,
+      "at": 7.5
+    },
+    {
+      "kind": "metal",
+      "track": "Detail",
+      "note": 43,
+      "db": -11,
+      "duration": 3.189,
+      "at": 7.509
+    },
+    {
+      "kind": "pad",
+      "track": "Body",
+      "note": 28,
+      "db": -5,
+      "duration": 1.57,
+      "at": 14
+    },
+    {
+      "kind": "metal",
+      "track": "Detail",
+      "note": 40,
+      "db": -10,
+      "duration": 1.052,
+      "at": 14.0
+    },
+    {
+      "kind": "skin",
+      "track": "Body",
+      "note": 45,
+      "db": -5,
+      "duration": 1.21,
+      "at": 23.5
+    },
+    {
+      "kind": "metal",
+      "track": "Detail",
+      "note": 57,
+      "db": -11,
+      "duration": 0.811,
+      "at": 23.554
+    }
+  ],
+  "marks": [
+    [
+      0,
+      "Threshold"
+    ],
+    [
+      7.5,
+      "Footsteps"
+    ],
+    [
+      14,
+      "Door opens"
+    ],
+    [
+      23.5,
+      "Sting"
+    ]
+  ]
+}

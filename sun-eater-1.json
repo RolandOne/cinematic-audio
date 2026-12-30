@@ -1,0 +1,353 @@
+{
+  "seconds": 30,
+  "seed": 321,
+  "room": 1.8,
+  "fade": 0.3,
+  "tracks": [
+    {
+      "name": "Atmosphere",
+      "send": 0.3,
+      "duck": [
+        "Body",
+        3
+      ]
+    },
+    {
+      "name": "Body",
+      "send": 0.14,
+      "drive": 0.55
+    },
+    {
+      "name": "Detail",
+      "hp": 180,
+      "send": 0.25
+    },
+    {
+      "name": "Motion",
+      "send": 0.2
+    }
+  ],
+  "events": [
+    {
+      "track": "Atmosphere",
+      "at": 0,
+      "kind": "pad",
+      "duration": 7,
+      "db": -15,
+      "note": 45
+    },
+    {
+      "track": "Detail",
+      "kind": "felt",
+      "at": 0.32,
+      "duration": 1.4850000000000003,
+      "db": -17,
+      "note": 57,
+      "pan": 0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "felt",
+      "at": 1.42,
+      "duration": 1.4850000000000003,
+      "db": -20,
+      "note": 62,
+      "pan": -0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "felt",
+      "at": 2.52,
+      "duration": 2.2,
+      "db": -17,
+      "note": 69,
+      "pan": 0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "felt",
+      "at": 3.62,
+      "duration": 1.4850000000000003,
+      "db": -20,
+      "note": 64,
+      "pan": -0.24
+    },
+    {
+      "track": "Atmosphere",
+      "at": 6,
+      "kind": "pad",
+      "duration": 7,
+      "db": -15,
+      "note": 50
+    },
+    {
+      "track": "Detail",
+      "kind": "felt",
+      "at": 6.32,
+      "duration": 1.4850000000000003,
+      "db": -17,
+      "note": 62,
+      "pan": 0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "felt",
+      "at": 7.42,
+      "duration": 1.4850000000000003,
+      "db": -20,
+      "note": 67,
+      "pan": -0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "felt",
+      "at": 8.52,
+      "duration": 2.2,
+      "db": -17,
+      "note": 74,
+      "pan": 0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "felt",
+      "at": 9.62,
+      "duration": 1.4850000000000003,
+      "db": -20,
+      "note": 69,
+      "pan": -0.24
+    },
+    {
+      "track": "Atmosphere",
+      "at": 12,
+      "kind": "pad",
+      "duration": 7,
+      "db": -15,
+      "note": 52
+    },
+    {
+      "track": "Detail",
+      "kind": "felt",
+      "at": 13.42,
+      "duration": 1.4850000000000003,
+      "db": -20,
+      "note": 69,
+      "pan": -0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "felt",
+      "at": 14.52,
+      "duration": 2.2,
+      "db": -17,
+      "note": 76,
+      "pan": 0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "felt",
+      "at": 15.62,
+      "duration": 1.4850000000000003,
+      "db": -20,
+      "note": 71,
+      "pan": -0.24
+    },
+    {
+      "track": "Atmosphere",
+      "at": 18,
+      "kind": "pad",
+      "duration": 7,
+      "db": -15,
+      "note": 47
+    },
+    {
+      "track": "Detail",
+      "kind": "felt",
+      "at": 18.32,
+      "duration": 1.4850000000000003,
+      "db": -17,
+      "note": 59,
+      "pan": 0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "felt",
+      "at": 19.42,
+      "duration": 1.4850000000000003,
+      "db": -20,
+      "note": 64,
+      "pan": -0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "felt",
+      "at": 20.52,
+      "duration": 2.2,
+      "db": -17,
+      "note": 71,
+      "pan": 0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "felt",
+      "at": 21.62,
+      "duration": 1.4850000000000003,
+      "db": -20,
+      "note": 66,
+      "pan": -0.24
+    },
+    {
+      "track": "Atmosphere",
+      "at": 24,
+      "kind": "pad",
+      "duration": 6,
+      "db": -15,
+      "note": 45
+    },
+    {
+      "track": "Detail",
+      "kind": "felt",
+      "at": 24.32,
+      "duration": 1.4850000000000003,
+      "db": -17,
+      "note": 57,
+      "pan": 0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "felt",
+      "at": 25.42,
+      "duration": 1.4850000000000003,
+      "db": -20,
+      "note": 62,
+      "pan": -0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "felt",
+      "at": 26.52,
+      "duration": 2.2,
+      "db": -17,
+      "note": 69,
+      "pan": 0.24
+    },
+    {
+      "track": "Detail",
+      "kind": "felt",
+      "at": 27.62,
+      "duration": 1.4850000000000003,
+      "db": -20,
+      "note": 64,
+      "pan": -0.24
+    },
+    {
+      "kind": "grains",
+      "track": "Body",
+      "note": 47,
+      "db": -5,
+      "duration": 0.52,
+      "density": 69,
+      "ring": 0.12,
+      "pan": -0.8,
+      "end_pan": 0.8,
+      "at": 0
+    },
+    {
+      "kind": "skin",
+      "track": "Body",
+      "note": 40,
+      "db": -13,
+      "duration": 0.348,
+      "at": 0.027
+    },
+    {
+      "kind": "grains",
+      "track": "Body",
+      "note": 56,
+      "db": -5,
+      "duration": 0.64,
+      "density": 120,
+      "ring": 0.24,
+      "pan": -0.8,
+      "end_pan": 0.8,
+      "at": 5
+    },
+    {
+      "kind": "skin",
+      "track": "Body",
+      "note": 49,
+      "db": -11,
+      "duration": 0.429,
+      "at": 5.054
+    },
+    {
+      "kind": "felt",
+      "track": "Body",
+      "note": 70,
+      "db": -5,
+      "duration": 1.56,
+      "at": 12.5
+    },
+    {
+      "kind": "pad",
+      "track": "Detail",
+      "note": 82,
+      "db": -11,
+      "duration": 1.045,
+      "at": 12.554
+    },
+    {
+      "kind": "skin",
+      "track": "Body",
+      "note": 42,
+      "db": -5,
+      "duration": 1.87,
+      "at": 20
+    },
+    {
+      "kind": "metal",
+      "track": "Detail",
+      "note": 54,
+      "db": -10,
+      "duration": 1.253,
+      "at": 20.045
+    },
+    {
+      "kind": "pad",
+      "track": "Body",
+      "note": 55,
+      "db": -5,
+      "duration": 2.94,
+      "at": 26.25
+    },
+    {
+      "kind": "metal",
+      "track": "Detail",
+      "note": 67,
+      "db": -14,
+      "duration": 1.97,
+      "at": 26.331
+    }
+  ],
+  "marks": [
+    [
+      0,
+      "Wide shot"
+    ],
+    [
+      5,
+      "First steps"
+    ],
+    [
+      12.5,
+      "Dust wall"
+    ],
+    [
+      20,
+      "Charge"
+    ],
+    [
+      26.25,
+      "Title"
+    ]
+  ]
+}
