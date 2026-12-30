@@ -4,9 +4,9 @@ Create three original takes against a short video, compare them at the same play
 
 ## Listen to Resonance
 
-**[▶ Play the V2 sampler](https://rolandone.github.io/cinematic-audio/sampler.mp3)** · **[▶ Play the original sampler](https://rolandone.github.io/cinematic-audio/original/sampler.mp3)**
+**[▶ Play the V2 sampler](https://rolandone.github.io/cinematic-audio/sampler.html)** · **[▶ Play the original sampler](https://rolandone.github.io/cinematic-audio/original/sampler.html)**
 
-Each sampler runs for 30 seconds. The MP3 links open in your browser. No installation or sign-in required.
+Each sampler runs for 30 seconds. Each Play link opens a browser player with audio controls and an MP3 link. No installation or sign-in required.
 
 [![Open Resonance V2 to compare three takes of Aphelion](docs/resonance.png)](https://rolandone.github.io/cinematic-audio/)
 
@@ -16,14 +16,14 @@ Each sampler runs for 30 seconds. The MP3 links open in your browser. No install
 
 | Cue | V2 take 1 | Original Cinema mix |
 | --- | --- | --- |
-| Aphelion | [▶ Sci-fi](https://rolandone.github.io/cinematic-audio/aphelion.mp3) · [Compare](https://rolandone.github.io/cinematic-audio/#aphelion) | [▶ Play](https://rolandone.github.io/cinematic-audio/original/aphelion.mp3) · [Compare](https://rolandone.github.io/cinematic-audio/original/#aphelion) |
-| Redline | [▶ Action](https://rolandone.github.io/cinematic-audio/redline.mp3) · [Compare](https://rolandone.github.io/cinematic-audio/#redline) | [▶ Play](https://rolandone.github.io/cinematic-audio/original/redline.mp3) · [Compare](https://rolandone.github.io/cinematic-audio/original/#redline) |
-| Sun Eater | [▶ Documentary](https://rolandone.github.io/cinematic-audio/sun-eater.mp3) · [Compare](https://rolandone.github.io/cinematic-audio/#sun-eater) | [▶ Play](https://rolandone.github.io/cinematic-audio/original/sun-eater.mp3) · [Compare](https://rolandone.github.io/cinematic-audio/original/#sun-eater) |
-| Letters Home | [▶ Emotional](https://rolandone.github.io/cinematic-audio/letters-home.mp3) · [Compare](https://rolandone.github.io/cinematic-audio/#letters-home) | [▶ Play](https://rolandone.github.io/cinematic-audio/original/letters-home.mp3) · [Compare](https://rolandone.github.io/cinematic-audio/original/#letters-home) |
-| Dead Air | [▶ Horror](https://rolandone.github.io/cinematic-audio/dead-air.mp3) · [Compare](https://rolandone.github.io/cinematic-audio/#dead-air) | [▶ Play](https://rolandone.github.io/cinematic-audio/original/dead-air.mp3) · [Compare](https://rolandone.github.io/cinematic-audio/original/#dead-air) |
-| Skyguard | — | [▶ Play](https://rolandone.github.io/cinematic-audio/original/skyguard.mp3) · [Compare](https://rolandone.github.io/cinematic-audio/original/#skyguard) |
-| Glass Orchard | — | [▶ Play](https://rolandone.github.io/cinematic-audio/original/glass-orchard.mp3) · [Compare](https://rolandone.github.io/cinematic-audio/original/#glass-orchard) |
-| Last Train | — | [▶ Play](https://rolandone.github.io/cinematic-audio/original/last-train.mp3) · [Compare](https://rolandone.github.io/cinematic-audio/original/#last-train) |
+| Aphelion | [▶ Sci-fi](https://rolandone.github.io/cinematic-audio/aphelion.html) · [Compare](https://rolandone.github.io/cinematic-audio/#aphelion) | [▶ Play](https://rolandone.github.io/cinematic-audio/original/aphelion.html) · [Compare](https://rolandone.github.io/cinematic-audio/original/#aphelion) |
+| Redline | [▶ Action](https://rolandone.github.io/cinematic-audio/redline.html) · [Compare](https://rolandone.github.io/cinematic-audio/#redline) | [▶ Play](https://rolandone.github.io/cinematic-audio/original/redline.html) · [Compare](https://rolandone.github.io/cinematic-audio/original/#redline) |
+| Sun Eater | [▶ Documentary](https://rolandone.github.io/cinematic-audio/sun-eater.html) · [Compare](https://rolandone.github.io/cinematic-audio/#sun-eater) | [▶ Play](https://rolandone.github.io/cinematic-audio/original/sun-eater.html) · [Compare](https://rolandone.github.io/cinematic-audio/original/#sun-eater) |
+| Letters Home | [▶ Emotional](https://rolandone.github.io/cinematic-audio/letters-home.html) · [Compare](https://rolandone.github.io/cinematic-audio/#letters-home) | [▶ Play](https://rolandone.github.io/cinematic-audio/original/letters-home.html) · [Compare](https://rolandone.github.io/cinematic-audio/original/#letters-home) |
+| Dead Air | [▶ Horror](https://rolandone.github.io/cinematic-audio/dead-air.html) · [Compare](https://rolandone.github.io/cinematic-audio/#dead-air) | [▶ Play](https://rolandone.github.io/cinematic-audio/original/dead-air.html) · [Compare](https://rolandone.github.io/cinematic-audio/original/#dead-air) |
+| Skyguard | — | [▶ Play](https://rolandone.github.io/cinematic-audio/original/skyguard.html) · [Compare](https://rolandone.github.io/cinematic-audio/original/#skyguard) |
+| Glass Orchard | — | [▶ Play](https://rolandone.github.io/cinematic-audio/original/glass-orchard.html) · [Compare](https://rolandone.github.io/cinematic-audio/original/#glass-orchard) |
+| Last Train | — | [▶ Play](https://rolandone.github.io/cinematic-audio/original/last-train.html) · [Compare](https://rolandone.github.io/cinematic-audio/original/#last-train) |
 
 
 [Recording credits](https://rolandone.github.io/cinematic-audio/Credits.txt) · [V2 video preview](https://rolandone.github.io/cinematic-audio/Resonance-V2.mp4) · [Original video preview](https://rolandone.github.io/cinematic-audio/Resonance-Original.mp4)
